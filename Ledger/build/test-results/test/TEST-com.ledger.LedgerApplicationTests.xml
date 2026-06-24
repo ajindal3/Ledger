@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ledger.LedgerApplicationTests" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-06-19T10:55:03" hostname="UKK2DF7W2Y5C" time="0.579">
+  <properties/>
+  <testcase name="depositShouldReturnCreatedTransactionWithAccountId()" classname="com.ledger.LedgerApplicationTests" time="0.547"/>
+  <testcase name="getBalanceShouldReturnOk()" classname="com.ledger.LedgerApplicationTests" time="0.005"/>
+  <testcase name="getTransactionsShouldReturnOk()" classname="com.ledger.LedgerApplicationTests" time="0.004"/>
+  <testcase name="accountsShouldBeIsolated()" classname="com.ledger.LedgerApplicationTests" time="0.004"/>
+  <testcase name="serviceRejectsNullAmount()" classname="com.ledger.LedgerApplicationTests" time="0.002"/>
+  <testcase name="withdrawShouldFailWhenInsufficientFunds()" classname="com.ledger.LedgerApplicationTests" time="0.007"/>
+  <testcase name="contextLoads()" classname="com.ledger.LedgerApplicationTests" time="0.001"/>
+  <testcase name="depositThenWithdrawShouldReflectCorrectBalance()" classname="com.ledger.LedgerApplicationTests" time="0.001"/>
+  <testcase name="invalidAmountShouldReturnBadRequest()" classname="com.ledger.LedgerApplicationTests" time="0.003"/>
+  <system-out><![CDATA[11:55:03.189 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ledger.LedgerApplicationTests]: LedgerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:55:03.227 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ledger.LedgerApplication for test class com.ledger.LedgerApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-06-19T11:55:03.363+01:00  INFO 65340 --- [ledger] [    Test worker] com.ledger.LedgerApplicationTests        : Starting LedgerApplicationTests using Java 21.0.9 with PID 65340 (started by ajd02 in /Users/ajd02/workspace/Ledger)
+2026-06-19T11:55:03.363+01:00  INFO 65340 --- [ledger] [    Test worker] com.ledger.LedgerApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2026-06-19T11:55:03.704+01:00  INFO 65340 --- [ledger] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-06-19T11:55:03.710+01:00  INFO 65340 --- [ledger] [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-19T11:55:03.710+01:00  INFO 65340 --- [ledger] [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-19T11:55:03.735+01:00  INFO 65340 --- [ledger] [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-19T11:55:03.736+01:00  INFO 65340 --- [ledger] [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 366 ms
+2026-06-19T11:55:03.876+01:00  INFO 65340 --- [ledger] [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 65228 (http) with context path ''
+2026-06-19T11:55:03.880+01:00  INFO 65340 --- [ledger] [    Test worker] com.ledger.LedgerApplicationTests        : Started LedgerApplicationTests in 0.608 seconds (process running for 1.026)
+2026-06-19T11:55:04.375+01:00  INFO 65340 --- [ledger] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-19T11:55:04.375+01:00  INFO 65340 --- [ledger] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-19T11:55:04.375+01:00  INFO 65340 --- [ledger] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/ajd02/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.13/979ce25f7d3096a2e82214ba7dc972a05ce7a171/byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
